@@ -58,7 +58,7 @@ household-labor-supply/
 
 Separate OLS models for men and women:
 
-$$LM_i = \beta_0 + \beta_1 AGE_i + \beta_2 YEARSEDUC_i + \beta_3 NCHILD0_6 + \beta_4 nchild7_18 + \beta_5 TD_{spouse} + \beta_6 \ln w_{spouse} + \beta_7 SEXRATIO + \varepsilon_i$$
+$$LM_i = \beta_0 + \beta_1 AGE_i + \beta_2 YEARSEDUC_i + \beta_3 NCHILD0_6 + \beta_4 nchild_{7-18} + \beta_5 TD_{spouse} + \beta_6 \ln w_{spouse} + \beta_7 SEXRATIO + \varepsilon_i$$
 
 - **Dependent variable:** $LM$ — yearly market working hours (thousands)
 - **Key regressors:** Age, education, children (0-6 and 7-18), spousal domestic hours, spousal log wage, sex ratio
